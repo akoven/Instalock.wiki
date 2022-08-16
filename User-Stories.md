@@ -22,6 +22,8 @@
 * When viewing a post, I would like to make a comment on the post.
 * I would also like the ability to edit, or delete my comment on a specific post.  
 
+**Log Out**
+* When clicking on the log out button, I would like to be logged out of my session and be redirected to the home page where I am given the option to sign up or log in.
 
 
 
