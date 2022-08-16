@@ -18,7 +18,7 @@
 * GET '/api/profile': get all data for logged in user
 
 ### Likes
-* GET '/api/likes/<postId>': get likes for posts
+* GET '/api/likes/:postId' get likes for posts
 * GET '/api/likes/<commentId>': get likes for comments
 * DELETE '/api/likes/<postId>': delete or "unlike" a post
 * DELETE '/api/likes/<commentId>': delete or "unlike" a comment
