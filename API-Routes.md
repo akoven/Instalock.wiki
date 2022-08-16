@@ -17,3 +17,15 @@
 ### User Profile
 * GET '/api/profile': get all data for logged in user
 
+### Likes
+* GET '/api/likes/:<postId>': get likes for posts
+* GET '/api/likes/:<commentId>': get likes for comments
+* DELETE '/api/likes/:<postId>': delete or "unlike" a post
+* DELETE '/api/likes/:<commentId>': delete or "unlike" a comment
+
+### Comments
+* GET '/api/comment/:<postId>: display a comment or comments for a post if available
+* POST '/api/comment/:<postId>': post a comment on a post
+* PUT/PATCH '/api/comment/:<postId>': edit a comment on a post
+* DELETE '/api/comment/:<postId>: delete a comment on a post
+
