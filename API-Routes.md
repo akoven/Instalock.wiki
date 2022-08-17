@@ -16,6 +16,7 @@
 
 ### User Profile
 * GET '/api/profile': get all data for logged in user
+* GET '/api/:userId' : get the data for a specific user
 
 ### Likes
 * GET '/api/likes/:postId' get likes for posts
