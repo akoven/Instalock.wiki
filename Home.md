@@ -4,3 +4,4 @@ As a logged in user, you can create posts, upload images, comment on your images
 
 
 
+[841b66e2-807f-476a-9d5d-6669702e12ce.webm](https://user-images.githubusercontent.com/89858837/187262930-b11ed118-2f72-4b8f-a5f3-5f7027d20650.webm)
